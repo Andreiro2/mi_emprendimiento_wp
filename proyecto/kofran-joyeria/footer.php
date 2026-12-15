@@ -24,6 +24,11 @@
 			<ul>
 				<li><a href="https://www.instagram.com/joyaskofran/" target="_blank" rel="noopener">Instagram @joyaskofran</a></li>
 			</ul>
+			<h3>Legal</h3>
+			<ul>
+				<li><a href="<?php echo esc_url( home_url( '/politica-de-privacidad/' ) ); ?>">Política de privacidad</a></li>
+				<li><a href="<?php echo esc_url( home_url( '/politica-de-cookies/' ) ); ?>">Política de cookies</a></li>
+			</ul>
 		</div>
 
 		<p class="footer-legal">&copy; <?php echo esc_html( date( 'Y' ) ); ?> Joyas Kofran · Plata ley 925</p>

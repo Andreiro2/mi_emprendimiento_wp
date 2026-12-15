@@ -17,7 +17,7 @@
 <header class="sitio-header">
 	<div class="contenedor">
 		<a class="sitio-marca" href="<?php echo esc_url( home_url( '/' ) ); ?>">
-			<img class="sitio-logo" src="<?php echo esc_url( get_template_directory_uri() . '/assets/img/logo-kofran.jpg' ); ?>" alt="Logo Kofran Joyería" width="44" height="44">
+			<img class="sitio-logo" src="<?php echo esc_url( get_template_directory_uri() . '/assets/img/logo-kofran.webp' ); ?>" alt="Logo Kofran Joyería" width="44" height="44">
 			<span class="sitio-titulo">Joyas Kofran</span>
 		</a>
 
