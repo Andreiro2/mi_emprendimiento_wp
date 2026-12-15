@@ -17,7 +17,6 @@ $fotos = array(
 	array( 'collares-dijes', 'Collares con dije', 'Collares de plata 925 con dije de trébol negro, mano de Fátima y mariposa' ),
 	array( 'dijes-mesa', 'Dijes de plata 925', 'Dijes de plata 925: tréboles de colores, mariposas, corazón, letras y oso' ),
 	array( 'dije-oso', 'Dije de oso', 'Dije de oso de plata 925 con circón al centro' ),
-	array( 'dijes-mariposas', 'Dijes de mariposa y corazón', 'Dijes de plata 925 de mariposa verde, corazón y mariposa rosada' ),
 	array( 'dijes-trebol', 'Dijes de trébol', 'Dijes de trébol de plata 925 con esmalte rojo y café' ),
 );
 ?>
