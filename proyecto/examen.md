@@ -37,18 +37,26 @@
 
 ![Sitio en producción, celular](img/examen/produccion-movil.jpg)
 
+## Copia de seguridad
+
+Hice una copia completa del sitio en producción (archivos + base de datos) con **All-in-One WP Migration 7.114** el 15 de diciembre de 2026: archivo `joyaskofran-infinityfree-me-20261215-181647-fd4j1ivuxois.wpress` (199 MB). Dónde está guardada y cómo se restaura: sección «Respaldo» del [README](../README.md).
+
+![Copia de seguridad en All-in-One WP Migration](img/examen/respaldo-all-in-one.jpg)
+
 ## Lighthouse (móvil, URL de producción)
 
 ![Lighthouse móvil sobre la URL de producción](img/examen/lighthouse-movil.jpg)
 
 | Categoría | Puntaje |
 |---|---|
-| Rendimiento | PENDIENTE |
-| Accesibilidad | PENDIENTE |
-| Buenas prácticas | PENDIENTE |
-| SEO | PENDIENTE |
+| Rendimiento | 99 |
+| Accesibilidad | 100 |
+| Buenas prácticas | 100 |
+| SEO | 100 |
 
-Medido con PageSpeed Insights (Lighthouse) en modo móvil el PENDIENTE. Informe: PENDIENTE
+Medido con PageSpeed Insights (Lighthouse) en modo móvil sobre https://joyaskofran.infinityfree.me/ el **15 de diciembre de 2026 a las 3:17 p.m.** Métricas: FCP 1,2 s, LCP 1,7 s, TBT 0 ms, CLS 0. [Ver el informe](https://pagespeed.web.dev/analysis/https-joyaskofran-infinityfree-me/pzsirr7ekgkkkpvl98f2nb?form_factor=mobile).
+
+Las cuatro categorías quedaron en verde. Lo que más ayudó: guardar las fuentes dentro del tema (sin Google Fonts), pasar todas las fotos a WebP con el tamaño en que se muestran y cargar en diferido las imágenes que no están arriba. Los avisos que quedan (HTTP moderno y solicitudes que bloquean el renderizado) dependen del hosting gratis.
 
 ## Tipografías y colores (camino 2)
 

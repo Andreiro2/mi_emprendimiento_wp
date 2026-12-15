@@ -5,6 +5,8 @@
 **Dispositivo:** móvil
 **Fecha del análisis:** 23 de noviembre de 2026
 
+> **Actualización del examen (15 de diciembre de 2026):** con el home nuevo, las fuentes dentro del tema y las imágenes en WebP, el resultado en móvil fue **Rendimiento 99, Accesibilidad 100, Buenas prácticas 100 y SEO 100**. El detalle y el pantallazo están en [`examen.md`](examen.md#lighthouse-móvil-url-de-producción).
+
 ## 1. Resultados (1 pt)
 
 Hice dos análisis: uno antes y otro después de aplicar dos mejoras.
