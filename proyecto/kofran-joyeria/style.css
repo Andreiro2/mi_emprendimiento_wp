@@ -2,12 +2,34 @@
 Theme Name: Kofran Joyería
 Description: Tema propio de Joyas Kofran, joyería de plata ley 925. Hecho a partir de tema-base para Sitios Web y Landing Pages (DUOC UC).
 Author: Franco Reyes
-Version: 0.5
+Version: 0.6
 Text Domain: kofran-joyeria
 */
 
-/* Tipografías del DESIGN.md: Cormorant Garamond (títulos) e Inter (texto) */
-@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;600&display=swap");
+/* Tipografías del DESIGN.md: Cormorant Garamond (solo títulos) e Inter (texto).
+   Van dentro del tema (assets/fonts, licencia SIL Open Font License) para no cargar
+   nada desde Google: el sitio no envía datos de los visitantes a terceros. */
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("assets/fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("assets/fonts/inter-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("assets/fonts/inter-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
 
 /* ==========================================================
    1. VARIABLES — colores y tipografías de mi DESIGN.md
