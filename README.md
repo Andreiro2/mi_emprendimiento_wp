@@ -44,6 +44,7 @@ Cómo instalar mi tema en un WordPress limpio:
 
 **Cómo respaldo mi sitio:**
 
+- **Copia del examen (All-in-One WP Migration, la que uso ahora):** el 15 de diciembre de 2026 exporté el sitio completo (archivos + base de datos) desde **All-in-One WP Migration > Exportar > Archivo**. El archivo es `joyaskofran-infinityfree-me-20261215-181647-fd4j1ivuxois.wpress` (199 MB). Está guardado en el servidor (**All-in-One WP Migration > Copias de seguridad**) y una copia fuera del hosting, en Google Drive: **ENLACE-DRIVE** *(✏️ Franco: pega aquí el enlace de Drive y borra esta nota)*. No va dentro del repo porque GitHub no acepta archivos de más de 100 MB. Pantallazo: [`proyecto/img/examen/respaldo-all-in-one.jpg`](proyecto/img/examen/respaldo-all-in-one.jpg). Este plugin sí funciona en InfinityFree porque la copia corre mientras tengo abierta la página, sin depender de WP-Cron.
 - **BackWPup (configurado):** hay un trabajo «Archivos y bases de datos» que respalda los archivos y la base de datos **una vez al mes** y guarda el `.zip` en el servidor, en `wp-content/uploads/backwpup/…/backups/`, conservando las 3 últimas copias. Cuando el trabajo corre, la copia se descarga desde **BackWPup > Copias de seguridad > Descargar** y se guarda **fuera del sitio** (mi computador o Google Drive).
 - **Limitación de InfinityFree:** en el hosting gratis, BackWPup no alcanza a ejecutarse. Muestra el aviso «WP-Cron parece no estar funcionando» y la copia manual no avanza, porque el plugin arranca sus tareas con una petición del servidor hacia sí mismo y InfinityFree la bloquea. En un hosting pagado este método sí funciona.
 - **Respaldo manual (el que funciona en InfinityFree):**
@@ -58,6 +59,7 @@ Cómo instalar mi tema en un WordPress limpio:
 1. **Requisitos del servidor:** PHP 8.3 o superior, MySQL 8 o MariaDB 10.6 o superior, WordPress 7.1 o superior, HTTPS y unos 200 MB de espacio libre (el sitio pesa poco; el espacio extra es para las copias).
 2. **Instalar WordPress limpio:** con el instalador del hosting (Softaculous, como en InfinityFree) o subiendo WordPress desde wordpress.org y creando una base de datos vacía.
 3. **Restaurar el respaldo:**
+   - **Con All-in-One WP Migration** (la forma más simple): en el WordPress limpio instala el plugin, ve a **All-in-One WP Migration > Importar**, sube el `.wpress` y confirma. Luego inicia sesión con el usuario del sitio respaldado. Si el archivo supera el límite de subida del hosting, cópialo por FTP a `wp-content/ai1wm-backups/` y restáuralo desde **Copias de seguridad**.
    - **Con BackWPup** (si la copia se generó): descomprime el `.zip`, sube `wp-content/` por FTP, e importa el `.sql` que viene dentro con phpMyAdmin.
    - **Con el respaldo manual:** sube la carpeta `wp-content/` por FTP (reemplaza la del WordPress limpio) e importa el `.sql` en phpMyAdmin, en la base de datos del servidor nuevo.
    - Revisa que `wp-config.php` tenga el nombre, usuario y contraseña de la base de datos **nueva** y el mismo prefijo de tablas del respaldo.
@@ -83,6 +85,7 @@ Cómo instalar mi tema en un WordPress limpio:
 | Contact Form 7 | Formulario de la página Contacto (mensajes de confirmación y error en español) | Gratis | 6.2.5 |
 | WP Mail SMTP | Enviar los correos del formulario por SMTP (Gmail) | Gratis (tiene versión Pro) | 4.10.4 |
 | BackWPup | Respaldo programado de archivos y base de datos | Gratis (tiene versión Pro) | 5.7.8 |
+| All-in-One WP Migration | Copia completa del sitio (la del examen) y restauración en otro servidor | Gratis (tiene extensiones de pago, no las uso) | 7.114 |
 | Loginizer | Limita los intentos de inicio de sesión (viene con InfinityFree) | Gratis | 2.1.3 |
 | W3 Total Cache | Caché del sitio (viene con InfinityFree) | Gratis | 2.11.0 |
 
@@ -90,7 +93,7 @@ Borré los plugins y temas que no usaba (Akismet, Hello Dolly, Colibri Page Buil
 
 ## Páginas y entradas
 
-- **Páginas:** Inicio, Nosotros, Blog, Contacto
+- **Páginas:** Inicio, Nosotros, Galería, Blog, Contacto, Política de privacidad y Política de cookies (las dos últimas enlazadas en el pie)
 - **Entradas del blog:**
   - Cómo cuidar tus joyas de plata para que duren años
   - Cómo elegir la talla de anillo correcta
