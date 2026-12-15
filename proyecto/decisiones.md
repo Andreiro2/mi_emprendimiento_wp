@@ -1,7 +1,26 @@
 # Decisiones de mi sitio
 
 **Emprendimiento:** Joyas Kofran — joyas de plata 925 auténtica
-**Fecha:** 4 de noviembre de 2026 · **Última corrección:** 17 de noviembre de 2026 (checkpoint)
+**Fecha:** 4 de noviembre de 2026 · **Última corrección:** 15 de diciembre de 2026 (examen)
+
+## ⭐ Mi tema (destacado)
+
+> **Camino 2: tema propio · `kofran-joyeria` (Kofran Joyería)**
+
+| Dato | Valor |
+|---|---|
+| Nombre | Kofran Joyería (`kofran-joyeria`) |
+| Camino | 2 — tema propio, construido con IA a partir de `tema-base/` |
+| De dónde lo obtuve | Lo hice yo: carpeta [`proyecto/kofran-joyeria/`](kofran-joyeria/) de este repo |
+| Versión | 0.7 (15 de diciembre de 2026) |
+| Probado hasta | WordPress 7.1.5 en mi sitio Local y WordPress 7.1 en producción (InfinityFree, PHP 8.4) |
+| Gratis o de pago | Gratis: es mío y no depende de plugins ni plantillas de pago |
+| Soporta lo que necesito | Home según mi Stitch, blog con imagen destacada, páginas, menú, formulario de Contact Form 7 y **galería con ampliación** (`page-galeria.php`, mi extra). No necesito WooCommerce porque la tienda quedó para la etapa 2 |
+| Activo en producción | Sí, desde el 17 de noviembre de 2026 en https://joyaskofran.infinityfree.me/ |
+
+**Por qué lo elegí:** mi prototipo de Stitch tiene una identidad muy marcada (azul Kofran #1F4E79, fondo crema, Cormorant Garamond en los títulos) que un tema descargado me obligaba a imitar con ajustes y plugins de diseño. Con un tema propio el home sigue el orden y el estilo de mi prototipo sin constructores visuales, carga solo lo que uso (eso ayuda a Lighthouse en un hosting gratis y lento) y puedo explicar cada archivo. En noviembre probé Silverstorm y Zino y los descarté porque traían contenido de demostración y dependían de Colibri Page Builder.
+
+**Cambio después de la Sumativa 2:** ninguno de tema. Sigo con `kofran-joyeria` y en el examen solo lo amplié (ver «Cambios para el examen» al final).
 
 ## 1. Plugins (10 pts)
 
@@ -76,7 +95,7 @@ gantt
 |---|---|---|---|
 | Corregí las fuentes del tema a Cormorant Garamond e Inter | Decía Playfair Display y Plus Jakarta Sans | Era un error: mi `DESIGN.md` y mi prototipo de Stitch usan Cormorant Garamond e Inter | Commit `2e928f5` (paso 1) |
 | El tema propio empezó el 12 nov en vez del 5 nov y no activé el plan B | El plan B decía pasar a Twenty Twenty-Five si el home no estaba listo el 11 nov | El 12 nov hice el tema completo desde `tema-base/` y lo probé en un WordPress local sin errores, así que ya no había riesgo de no llegar | Commits `044da24` a `4dc86dc` (pasos 0 a 5) |
-| Probé los temas descargados Silverstorm y Zino (con Colibri Page Builder) y no los usé | Plan: solo tema propio | Quería comparar; Silverstorm traía contenido de demostración (texto en latín, botones en inglés) y mi tema ya tenía mi identidad. Quedan instalados pero inactivos | Captura de la vista previa de ambos temas, 17 nov |
+| Probé los temas descargados Silverstorm y Zino (con Colibri Page Builder) y no los usé | Plan: solo tema propio | Quería comparar; Silverstorm traía contenido de demostración (texto en latín, botones en inglés) y mi tema ya tenía mi identidad. Quedaron inactivos y el 23 nov los borré (guía de seguridad) | Captura de la vista previa de ambos temas, 17 nov |
 | Actualicé WordPress de 7.0.2 a 7.1.4 | WordPress 7.0.2 | Contact Form 7 pide WordPress 7.1 o superior (riesgo 2 del plan B) | Salud del sitio: WordPress 7.1.4, PHP 8.4.27 |
 | Activé `kofran-joyeria` y armé el menú Inicio · Nosotros · Blog · Contacto | Twenty Twenty-Five con menú Inicio · Nosotros · Blog | Checkpoint: tema elegido activo con mi identidad y Contacto en el menú | Sitio en producción, 17 nov; commit del paso 6 |
 | Creé la página Contacto con Contact Form 7 (nombre, correo, teléfono o WhatsApp, motivo y mensaje) | No había página Contacto | Funcionalidad imprescindible de captar datos para asesoría; el motivo de consulta ayuda a responder mejor | https://joyaskofran.infinityfree.me/contacto/ |
@@ -85,3 +104,23 @@ gantt
 | Moví Yoast SEO, Joinchat, AddToAny y BackWPup al 19–23 nov | La carta Gantt decía 14–17 nov | El tema se atrasó una semana; primero dejé listos el tema y Contacto, que pide el checkpoint | Carta Gantt actualizada en este documento |
 
 **Decisión:** Continúo con mi propuesta: tema propio `kofran-joyeria`. Ya está activo en InfinityFree con mi identidad (logo, colores y fuentes del `DESIGN.md`), tiene Inicio, Nosotros, Blog y Contacto en el menú, y las 3 entradas se ven con su foto. Para la entrega final me quedan las páginas Garantía y autenticidad, y Preguntas frecuentes, y los 4 plugins que faltan.
+
+
+## Cambios para el examen (15 y 16 de diciembre)
+
+| Qué cambié | Qué había antes | Por qué | Evidencia |
+|---|---|---|---|
+| Fuentes Cormorant Garamond e Inter dentro del tema (`assets/fonts/`) | Se cargaban desde Google Fonts | Así el sitio no carga contenido de terceros (no envía la IP de las visitas a Google) y Lighthouse deja de marcar la fuente como recurso que bloquea | Commit «fuentes Cormorant Garamond e Inter dentro del tema» |
+| Home en el orden de mi Stitch: hero, **4** beneficios, «Compra por tipo de pieza» **con foto**, galería, blog, llamada a la acción y pie | 3 beneficios y categorías solo con texto | El indicador 2 pide las secciones del prototipo en el mismo orden | Commit «home según el prototipo de Stitch» |
+| «Los básicos más elegidos» (productos con precio) → **adelanto de la galería** | En el Stitch eran 4 productos con precio | Todavía no tengo catálogo con precios definidos y no quiero inventarlos; muestro fotos reales de mis piezas | `front-page.php`, sección 4 |
+| Saqué «Lo que dicen nuestras clientas» | En el Stitch eran 3 reseñas | Eran textos de ejemplo de Stitch; no publico reseñas que no son reales. Vuelven cuando tenga reseñas de clientas | — |
+| Newsletter → llamada a «Quiero asesoría» (formulario de Contacto) | En el Stitch era un formulario de suscripción | No tengo herramienta de email marketing (quedó para la etapa 2); el formulario de Contacto ya capta los datos | `front-page.php`, sección 6 |
+| Aros y Pulseras sin foto, con «Consulta modelos» | En el Stitch todas las categorías tenían foto | Todavía no tengo fotos propias de aros ni pulseras | `front-page.php`, sección 3 |
+| Políticas de privacidad y de cookies, enlazadas en el pie | No existían | Indicador 7 del examen | Commit «enlaces legales en el pie» |
+| Imágenes en WebP con texto alternativo (logo, portada, categorías, galería y entradas) | Algunas en JPG | Indicador 5: menos peso y nada borroso | Carpeta `kofran-joyeria/assets/img/` |
+
+## Extra para el 7,0: galería con ampliación
+
+- **Qué es:** la página [Galería](https://joyaskofran.infinityfree.me/galeria/), en el menú, con 9 fotos reales de mis anillos, cadenas y dijes. Cada foto se abre en grande en un visor (se cierra con Esc o con «Cerrar», y se pasa de foto con las flechas). Sin JavaScript, cada foto abre la imagen grande igual. El home muestra un adelanto de 4 fotos.
+- **Por qué es importante para Joyas Kofran:** la frustración principal de mi proto-persona Camila es que «la foto sea un render o esté muy editada y el producto real se vea más opaco o más chico». La galería muestra las piezas reales, de cerca, para que vea el brillo de la plata y el tamaño antes de escribirnos. Además es la base del catálogo de la etapa 2: cada foto pasará a ser la ficha de un producto.
+- **Cómo cuida Lighthouse:** miniaturas WebP de 640 px (para la grilla) y ampliaciones de hasta 1400 px que solo se descargan al abrir el visor; las fotos que no se ven al cargar llevan `loading="lazy"`.
