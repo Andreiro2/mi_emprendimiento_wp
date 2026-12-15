@@ -19,5 +19,5 @@ Le pedí las dos políticas con esta condición: **tienen que ser verdaderas par
 ### Qué corregí o rechacé, y por qué
 - **Rechazamos Google Fonts** en vez de agregar un banner de cookies «por si acaso»: si el sitio no tiene analítica ni terceros, el banner diría algo que no pasa. La política lo explica.
 - Antes de publicar, la IA comprobó en el sitio en producción que no quedara ninguna petición a Google Fonts (ver `04-produccion-y-respaldo.md`).
-- ✏️ *Franco: confirma o cambia el plazo de **12 meses** para guardar los mensajes (lo propuso la IA) y anota tu decisión aquí.*
-- ✏️ *Franco: la política no muestra tu correo personal; para borrar datos, la persona escribe desde Contacto o por Instagram. Anota si estás de acuerdo o si prefieres poner un correo del emprendimiento.*
+- **Plazo de 12 meses:** lo propuso la IA y lo acepté. Es tiempo suficiente para responder dudas de tallas, cambios o pedidos repetidos, y después borro los mensajes de mi correo.
+- **Sin mi correo personal en la política:** estoy de acuerdo. Para pedir que se borren sus datos, la persona escribe desde Contacto o por Instagram. Cuando tenga dominio propio (etapa 2) crearé un correo del emprendimiento y lo agregaré.

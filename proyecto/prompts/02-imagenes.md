@@ -47,4 +47,7 @@ Elegí el extra **«Galería con ampliación»**, con mis fotos reales.
 ### Qué corregí o rechacé, y por qué
 - La primera versión tenía **10 fotos** y en la grilla de 3 columnas quedaba una sola en la última fila. Al revisarla en Local, la IA sacó «dijes de mariposa», que además se veía más borrosa, y quedaron 9.
 - Para las categorías **Aros** y **Pulseras** no usamos una foto que no fuera de esas piezas: quedaron como tarjeta de texto con «Consulta modelos».
-- ✏️ *Franco: anota aquí qué revisaste tú de las fotos o de los textos alternativos (por ejemplo, si alguna descripción no calzaba con la pieza).*
+- **Lo que revisé yo:**
+  - Las fotos son mías.
+  - Para el inicio elegí entre dos opciones la de la mano con los anillos («la opción 1»), porque muestra varias piezas puestas.
+  - Pedí que el logo fuera al inicio.
