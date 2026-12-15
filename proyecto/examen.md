@@ -25,6 +25,17 @@
 | Newsletter | Llamada a «Quiero asesoría» (formulario de Contacto) | El newsletter quedó para la etapa 2 |
 | Pie con navegación, servicio y redes | Navegación, Instagram y **Legal** (privacidad y cookies) | — |
 
+### Prueba de los 5 segundos
+
+Le mostré el home a mi compañero **Lucas Caballería** durante 5 segundos y le pregunté qué ofrezco. Su respuesta:
+
+> «Se entiende de primera qué vendes y de qué se trata tu emprendimiento, se ve tu stock y ofreces asesoría de inmediato.»
+
+Identificó las tres cosas que quería que se entendieran:
+- **Qué vendo:** joyas de plata 925.
+- **Que hay piezas para ver:** las categorías y la galería.
+- **Que puede pedir ayuda:** el botón «Pide asesoría».
+
 ## Mi sitio en Local y en producción
 
 **Local** (WordPress 7.1.5 + PHP 8.3 en `http://localhost:8099`, con mi tema y mi contenido):
